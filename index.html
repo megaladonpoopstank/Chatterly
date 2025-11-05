@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Chatterly – Meet the World</title>
+<style>
+  body { font-family: Arial; background: #f0f0f0; }
+  #videos { display: flex; justify-content: space-around; }
+  video { width: 45%; border: 1px solid #ccc; }
+  #mic-bar { height: 10px; background: green; width: 0%; }
+</style>
+</head>
+<body>
+<h1>Chatterly – Video Chat</h1>
+<div id="videos">
+  <video id="my-video" autoplay muted></video>
+  <video id="stranger-video" autoplay></video>
+</div>
+<div id="mic-bar"></div>
+<button id="connect-btn">Connect</button>
+<p>Contact: teaganbusiness@gmail.com</p>
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
